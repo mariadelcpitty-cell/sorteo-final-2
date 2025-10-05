@@ -2,7 +2,11 @@
   "name": "Control de Sorteos (PWA)",
   "short_name": "Sorteos",
   "description": "Aplicación para el control y registro de sorteos.",
-  "start_url": "./index.html",
+  
+  // CAMBIO CRÍTICO: Usamos la ruta relativa simple ("./") para proyectos de GitHub Pages.
+  // Esto hace que la PWA se inicie correctamente en la URL del proyecto.
+  "start_url": "./",
+  
   "display": "standalone",
   "background_color": "#f3f4f6",
   "theme_color": "#1e40af",
